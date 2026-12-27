@@ -5,7 +5,7 @@ messages = [
 ]
 
 model_name = "llama3.2:latest"
-
+#suhas suhas 
 while True:
     user_prompt = input("You: ")
 
@@ -27,3 +27,5 @@ while True:
 
     assistant_role = {"role": "assistant", "content": response}
     messages.append(assistant_role)
+
+
