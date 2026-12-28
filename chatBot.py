@@ -4,6 +4,7 @@ messages = [
     {"role": "system", "content": "You are a friendly assistant."}
 ]
 
+
 model_name = "llama3.2:latest"
 #suhas suhas 
 while True:
