@@ -9,3 +9,4 @@ for temp in temps:
     response = llm.invoke("What is AI?")
 
     print(f"Temperature: {temp}, Output: {response.content}")
+    # Learning LangChain temperature parameters
